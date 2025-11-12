@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Mascotas>
+  <Mascota>
+    <Nombre>mimi</Nombre>
+    <Tipo>null</Tipo>
+    <Genero>Hembra</Genero>
+    <Edad>10</Edad>
+    <Descripcion>hola</Descripcion>
+  </Mascota>
+  <Mascota>
+    <Nombre>uj</Nombre>
+    <Tipo>null</Tipo>
+    <Genero>Macho</Genero>
+    <Edad>21</Edad>
+    <Descripcion>le gustan las perritas</Descripcion>
+  </Mascota>
+  <Mascota>
+    <Nombre>holi</Nombre>
+    <Tipo>null</Tipo>
+    <Genero>Hembra</Genero>
+    <Edad>10</Edad>
+    <Descripcion>perro</Descripcion>
+  </Mascota>
+  <Mascota>
+    <Nombre>Firulais</Nombre>
+    <Tipo>Escoger</Tipo>
+    <Genero>Macho</Genero>
+    <Edad>4</Edad>
+    <Descripcion>Perro juguetón.</Descripcion>
+  </Mascota>
+  <Mascota>
+    <Nombre>Max</Nombre>
+    <Tipo>Perro</Tipo>
+    <Genero>Macho</Genero>
+    <Edad>1</Edad>
+    <Descripcion>Es un perrito de dos colores</Descripcion>
+  </Mascota>
+</Mascotas>
